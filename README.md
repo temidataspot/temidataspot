@@ -137,4 +137,3 @@ I am a data and AI specialist who builds the bridge between rigorous analysis an
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,30&height=120&section=footer" alt="footer" />
 </p>
-
